@@ -1,0 +1,8 @@
+QSmart Smart Queue Management System — General Rules:
+1. Availability: The QSmart platform operates 24/7 (Monday to Sunday). Specific operating hours depend on the individual venue or service provider.
+2. Token Booking: Visitors can book tokens via the WhatsApp chatbot or by scanning a QR code. No app installation is required.
+3. Estimated Wait Time: Wait times are dynamically calculated based on the current queue length and the type of service requested.
+4. Crowd-Gating Policy: When a venue's waiting area reaches 80% capacity, new visitors are advised to wait remotely and arrive only when notified.
+5. Smart Departure (Leave-Now) Alert: When travel time is available, visitors are prompted to leave when (Estimated Wait Time - Commute Time) is 10 minutes or less.
+6. Rescheduling: Visitors can reschedule their token by 10 to 60 minutes without losing their booking.
+7. Alerts & Communication: All booking confirmations, cancellations, status updates, and departure alerts are sent strictly via WhatsApp. No SMS messages are sent.

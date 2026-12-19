@@ -1,0 +1,36 @@
+{
+  "now_serving": "A08",
+  "hall_capacity": 20,
+  "current_waiting_count": 15,
+  "avg_wait_per_person_mins": 10,
+  "tokens": [
+    {
+      "token_id": "A09",
+      "name": "Karthik",
+      "service": "General",
+      "status": "waiting",
+      "eta_mins": 10
+    },
+    {
+      "token_id": "A10",
+      "name": "Divya",
+      "service": "Priority",
+      "status": "waiting",
+      "eta_mins": 20
+    },
+    {
+      "token_id": "A11",
+      "name": "Arun",
+      "service": "General",
+      "status": "waiting",
+      "eta_mins": 30
+    },
+    {
+      "token_id": "A12",
+      "name": "Pooja",
+      "service": "General",
+      "status": "waiting",
+      "eta_mins": 60
+    }
+  ]
+}
